@@ -1,8 +1,6 @@
 set noswapfile
 syntax on
 set incsearch ignorecase hlsearch
-set nowrap
-set autoindent
-set tabstop=2
+set tabstop=4
 set noexpandtab
 
