@@ -1,4 +1,2 @@
-set noswapfile
-set hlsearch incsearch ignorecase
-syntax on
+set noswapfile tabstop=4 shiftwidth=4
 
