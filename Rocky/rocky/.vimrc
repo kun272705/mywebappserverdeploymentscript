@@ -1,6 +1,4 @@
 set noswapfile
+set hlsearch incsearch ignorecase
 syntax on
-set incsearch ignorecase hlsearch
-set tabstop=4
-set noexpandtab
 
